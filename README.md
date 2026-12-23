@@ -26,16 +26,6 @@ I build LLM-powered applications, RAG-based document processing systems and data
 
 Beyond building, I'm constantly exploring new ideas, experimenting with technology and contributing to projects that create meaningful real-world impact
 
-## DSA
-
-- **LeetCode:** **39 problems solved** — [AreebaAli](https://leetcode.com/u/AreebaAli/)
-- **Coursework:** Working through [**MIT 6.006: Introduction to Algorithms**](https://github.com/AreebaAliSiddiqui/MIT-6.006-algorithms)
-
-<p align="center">
-  <a href="https://leetcode.com/u/AreebaAli/">
-    <img src="https://leetcard.jacoblin.cool/AreebaAli?theme=dark&font=Fira%20Code&ext=heatmap" alt="AreebaAli LeetCode Stats" width="460" />
-  </a>
-</p>
 
 <div align="center">
 
