@@ -12,11 +12,18 @@
 
 ## About Me
 
-- I'm a Computer Science junior at NED University of Engineering & Technology with a **CGPA of 3.75/4.00**.
-- I build LLM-powered applications, RAG-based document processing systems and data-driven web applications.
-- My current focus areas are **AI/ML, Generative AI & LLM Engineering, and Backend/Full-Stack Development**.
-- I enjoy working with Python, LLMs, RAG architectures, vector databases, APIs, and scalable software systems.
-- Beyond building, I'm constantly exploring new ideas, experimenting with technology and contributing to projects that create meaningful real-world impact
+I'm a Computer Science junior at NED University of Engineering & Technology with a **CGPA of 3.75/4.00**.
+ 
+I build LLM-powered applications, RAG-based document processing systems and data-driven web applications.
+
+My current focus areas are
+- **AI/ML**.
+- **Generative AI & LLM Engineering**.
+- **Backend/Full-Stack Development**.
+  
+I enjoy working with Python, LLMs, RAG architectures, vector databases, APIs, and scalable software systems.
+
+Beyond building, I'm constantly exploring new ideas, experimenting with technology and contributing to projects that create meaningful real-world impact
 
 ## Featured Projects
 
@@ -36,7 +43,7 @@ A Flask app that uses Gemini to optimize resumes for applicant tracking systems 
 | LSTM for NLP | Review of recent papers (2021–2026) and an experiment notebook |
 | Decision trees | Paper review and accuracy experiments with scikit-learn |
 
-## Data Structures & Algorithms
+## DSA
 
 <table align="center">
   <tr>
