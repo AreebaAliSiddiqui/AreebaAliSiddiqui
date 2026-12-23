@@ -14,17 +14,17 @@
 
 ## About Me
 
-I am a Computer Science junior at **NED University of Engineering & Technology** (Class of 2028) with a **CGPA of 3.75/4.00**.
+I am a Computer Science junior at **NED University of Engineering & Technology** with a **CGPA of 3.75/4.00**.
 
-I build LLM-powered applications, RAG-based document processing systems, AI-driven resume analysis tools, and data-driven web applications.
+I build LLM-powered applications, RAG-based document processing systems and data-driven web applications.
 
 **Focus Areas**
 
-- **AI / Machine Learning** — Model evaluation, NLP, and applied experimentation.
-- **Generative AI & LLM Engineering** — Retrieval-augmented generation, vector search, and grounded prompting.
-- **Backend & Full-Stack Development** — REST APIs, relational/vector databases, and production-oriented web systems.
+- **AI / Machine Learning** Model evaluation, NLP, and applied experimentation.
+- **Generative AI & LLM Engineering** RAG, vector search, and grounded prompting.
+- **Backend & Full-Stack Development** REST APIs, relational/vector databases, and production-oriented web systems.
 
-I enjoy experimenting with emerging AI tooling, refining retrieval and backend architectures, and building practical software with measurable utility.
+Beyond building, I'm constantly exploring new ideas, experimenting with technology and contributing to projects that create meaningful real-world impact
 
 ## DSA
 
