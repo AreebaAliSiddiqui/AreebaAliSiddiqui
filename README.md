@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=800&size=48&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&height=90&lines=Areeba+Ali+Siddiqui;AI+Engineer" alt="Areeba Ali Siddiqui, AI Engineer" />
+  <img src="./banner.svg" width="100%" alt="Areeba Ali Siddiqui" />
 </p>
 
 <div align="center">
