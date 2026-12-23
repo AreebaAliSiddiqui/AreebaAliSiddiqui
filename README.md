@@ -1,8 +1,10 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=800&size=48&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&height=90&lines=Areeba+Ali+Siddiqui;AI+Engineer" alt="Areeba Ali Siddiqui, AI Engineer" />
+</p>
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=60&lines=Areeba+Ali+Siddiqui;AI+Engineer" alt="Areeba Ali Siddiqui, AI Engineer" />
-
-### Areeba Ali Siddiqui · CS @ NED '28 · AI & Software Engineering
+**Computer Science Junior · AI/ML & LLM Engineering · Full-Stack Development**
 
 [LinkedIn](https://www.linkedin.com/in/areebaalisiddiqui) · [Email](mailto:areebaalisiddiqui@gmail.com) · [X](https://x.com/AREBELALI) · [LeetCode](https://leetcode.com/u/AreebaAli/)
 
@@ -12,114 +14,128 @@
 
 ## About Me
 
-I'm a Computer Science junior at NED University of Engineering & Technology with a **CGPA of 3.75/4.00**.
- 
-I build LLM-powered applications, RAG-based document processing systems and data-driven web applications.
+I am a Computer Science junior at **NED University of Engineering & Technology** (Class of 2028) with a **CGPA of 3.75/4.00**.
 
-My current focus areas are
-- **AI/ML**.
-- **Generative AI & LLM Engineering**.
-- **Backend/Full-Stack Development**.
-  
-I enjoy working with Python, LLMs, RAG architectures, vector databases, APIs, and scalable software systems.
+I build LLM-powered applications, RAG-based document processing systems, AI-driven resume analysis tools, and data-driven web applications.
 
-Beyond building, I'm constantly exploring new ideas, experimenting with technology and contributing to projects that create meaningful real-world impact
+**Focus Areas**
 
-## Featured Projects
+- **AI / Machine Learning** — Model evaluation, NLP, and applied experimentation.
+- **Generative AI & LLM Engineering** — Retrieval-augmented generation, vector search, and grounded prompting.
+- **Backend & Full-Stack Development** — REST APIs, relational/vector databases, and production-oriented web systems.
 
-### [TalkToPdfGPT](https://github.com/AreebaAliSiddiqui/TalkToPdfGPT) · [Live demo](https://talktopdfgpt.duckdns.org/)
-
-A collaborative RAG app for chatting with PDFs, with source and page references, five answer modes and cloud sync for Google Drive, Dropbox and Notion.
-
-### [ResumeAI](https://github.com/AreebaAliSiddiqui/ResumeAI)
-
-A Flask app that uses Gemini to optimize resumes for applicant tracking systems (ATS).
-
-## Research
-
-| Topic | Work |
-|---|---|
-| Machine learning for breast cancer | Group literature review of 46 papers, with Colab experiments |
-| LSTM for NLP | Review of recent papers (2021–2026) and an experiment notebook |
-| Decision trees | Paper review and accuracy experiments with scikit-learn |
+I enjoy experimenting with emerging AI tooling, refining retrieval and backend architectures, and building practical software with measurable utility.
 
 ## DSA
 
-<table align="center">
-  <tr>
-    <th>Platform</th>
-    <th>Problems Solved</th>
-    <th>Profile</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://cdn.simpleicons.org/leetcode" height="20" alt="" />&nbsp; LeetCode</td>
-    <td align="center"><b>39</b></td>
-    <td align="center"><a href="https://leetcode.com/u/AreebaAli/">AreebaAli</a></td>
-  </tr>
-</table>
-
-Also working through [MIT 6.006 Introduction to Algorithms](https://github.com/AreebaAliSiddiqui/MIT-6.006-algorithms).
-
-## Tech Stack
+- **LeetCode:** **39 problems solved** — [AreebaAli](https://leetcode.com/u/AreebaAli/)
+- **Coursework:** Working through [**MIT 6.006: Introduction to Algorithms**](https://github.com/AreebaAliSiddiqui/MIT-6.006-algorithms)
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,html,css,bootstrap,flask,sklearn,git,github,githubactions" alt="Python, Java, HTML, CSS, Bootstrap, Flask, scikit-learn, Git, GitHub, GitHub Actions" />
+  <a href="https://leetcode.com/u/AreebaAli/">
+    <img src="https://leetcard.jacoblin.cool/AreebaAli?theme=dark&font=Fira%20Code&ext=heatmap" alt="AreebaAli LeetCode Stats" width="460" />
+  </a>
 </p>
-<p align="center">
-  <img height="40" src="https://cdn.simpleicons.org/langchain/1C3C3C/ffffff" alt="LangChain" title="LangChain" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" title="Hugging Face" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.simpleicons.org/ollama/000000/ffffff" alt="Ollama" title="Ollama" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.simpleicons.org/googlegemini" alt="Gemini" title="Gemini" />
-</p>
-<p align="center">Machine Learning · NLP · LLMs · RAG · ChromaDB · SQL · SQL Server</p>
-
-## GitHub Stats
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
-  <img height="175" src="./profile/stats.svg" alt="GitHub stats and rank" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
-  <img height="175" src="./profile/top-langs.svg" alt="Top languages" />
-</picture>
+## Technical Skills
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AreebaAliSiddiqui&theme=github-dark-blue&hide_border=true" />
-  <img src="https://streak-stats.demolab.com?user=AreebaAliSiddiqui&theme=default&hide_border=true" alt="GitHub streak" />
-</picture>
+### Programming Languages
 
+<p>
+  <img src="https://cdn.simpleicons.org/python" height="48" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/java/java-original.svg" height="48" alt="Java" title="Java" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript" height="48" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" height="48" alt="HTML5" title="HTML5" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" height="48" alt="CSS3" title="CSS3" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql" height="48" alt="SQL (MySQL)" title="SQL (MySQL)" />
+</p>
+
+### AI / Machine Learning
+
+<p>
+  <img src="https://cdn.simpleicons.org/scikitlearn" height="48" alt="scikit-learn" title="scikit-learn" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlecolab" height="48" alt="Google Colab" title="Google Colab" />
+</p>
+
+### LLM & Retrieval Technologies
+
+<p>
+  <img src="https://cdn.simpleicons.org/googlegemini" height="48" alt="Google Gemini" title="Google Gemini" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C/ffffff" height="48" alt="LangChain" title="LangChain" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ollama/000000/ffffff" height="48" alt="Ollama" title="Ollama" />&nbsp;&nbsp;
+  <img src="https://github.com/chroma-core.png?size=96" height="48" alt="ChromaDB" title="ChromaDB" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/huggingface" height="48" alt="Hugging Face and RAG" title="Hugging Face and RAG" />
+</p>
+
+### Backend & Databases
+
+<p>
+  <img src="https://cdn.simpleicons.org/flask/000000/ffffff" height="48" alt="Flask" title="Flask" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs" height="48" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/express/000000/ffffff" height="48" alt="Express" title="Express" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/react" height="48" alt="React" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql" height="48" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="SQL Server" title="SQL Server" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/bootstrap" height="48" alt="Bootstrap" title="Bootstrap" />
+</p>
+
+### Tools & Development
+
+<p>
+  <img src="https://cdn.simpleicons.org/git" height="48" alt="Git" title="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/000000/ffffff" height="48" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/githubactions" height="48" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker" height="48" alt="Docker" title="Docker" />
+</p>
+
+</div>
+
+## GitHub Statistics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <img height="170" src="./profile/stats.svg" alt="GitHub activity overview" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <img height="170" src="./profile/top-langs.svg" alt="Top languages distribution" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AreebaAliSiddiqui&theme=github-dark-blue&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=AreebaAliSiddiqui&theme=default&hide_border=true" alt="GitHub streak" />
+  </picture>
+</p>
+
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AreebaAliSiddiqui/AreebaAliSiddiqui/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AreebaAliSiddiqui/AreebaAliSiddiqui/output/github-snake.svg" />
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/AreebaAliSiddiqui/AreebaAliSiddiqui/output/github-snake.svg" />
 </picture>
-
-</div>
+</p>
 
 ## Achievements
 
-- 🏆 **Winner, Coding Competition, TechFiesta 2K26** (Department of CS, TIEST, NED University) · [post](https://www.linkedin.com/posts/areebaalisiddiqui_codingcompetition-techfiesta2k26-neduniversity-activity-7531757226189885441-ATXu/)
-- 🎓 **CGPA 3.751/4**, with a 3.95/4 latest semester
+- **Winner, Coding Competition — TechFiesta 2K26** (Department of CS, TIEST, NED University) · [Announcement](https://www.linkedin.com/posts/areebaalisiddiqui_codingcompetition-techfiesta2k26-neduniversity-activity-7531757226189885441-ATXu/)
+- **3.95 / 4.00 GPA** in the latest semester
 
 ## Certifications
 
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><img src="https://cdn.simpleicons.org/datacamp" height="48" alt="DataCamp" /><br /><br /><b>Associate AI Engineer for Developers</b><br /><sub>DataCamp</sub></td>
-    <td align="center" width="25%"><img src="https://cdn.simpleicons.org/datacamp" height="48" alt="DataCamp" /><br /><br /><b>LLM Applications with LangChain</b><br /><sub>DataCamp</sub></td>
-    <td align="center" width="25%"><img src="https://cdn.simpleicons.org/datacamp" height="48" alt="DataCamp" /><br /><br /><b>Vector Databases with Pinecone</b><br /><sub>DataCamp</sub></td>
-    <td align="center" width="25%"><img src="https://cdn.simpleicons.org/googlecloud" height="48" alt="Google Cloud" /><br /><br /><b>Responsible AI: Applying AI Principles</b><br /><sub>Google Cloud</sub></td>
-  </tr>
-</table>
+<img src="https://cdn.simpleicons.org/datacamp" height="18" alt="DataCamp" title="DataCamp" />&nbsp; Associate AI Engineer for Developers<br />
+<img src="https://cdn.simpleicons.org/datacamp" height="18" alt="DataCamp" title="DataCamp" />&nbsp; LLM Applications with LangChain<br />
+<img src="https://cdn.simpleicons.org/datacamp" height="18" alt="DataCamp" title="DataCamp" />&nbsp; Vector Databases with Pinecone<br />
+<img src="https://cdn.simpleicons.org/googlecloud" height="18" alt="Google Cloud" title="Google Cloud" />&nbsp; Responsible AI: Applying AI Principles
 
 <details>
-<summary><b>View all certifications</b></summary>
-<br />
+<summary><strong>All Certifications</strong></summary>
 
-<p><img src="https://cdn.simpleicons.org/datacamp" height="20" alt="DataCamp" />&nbsp; <b>DataCamp</b></p>
+<img src="https://cdn.simpleicons.org/datacamp" height="20" alt="" />&nbsp; **DataCamp**
 
 - Intermediate SQL
 - Introduction to SQL
@@ -134,22 +150,24 @@ Also working through [MIT 6.006 Introduction to Algorithms](https://github.com/A
 - AI Fundamentals
 - Understanding Machine Learning
 
-<p><img src="https://cdn.simpleicons.org/googlecloud" height="20" alt="Google Cloud Skills Boost" />&nbsp; <b>Google Cloud Skills Boost</b></p>
+<img src="https://cdn.simpleicons.org/googlecloud" height="20" alt="" />&nbsp; **Google Cloud Skills Boost**
 
 - Prompt Design in Vertex AI
 - Introduction to Responsible AI
 - Introduction to Generative AI
 - Introduction to Large Language Models
 
-<p><img src="https://cdn.simpleicons.org/kaggle" height="20" alt="Kaggle" />&nbsp; <b>Kaggle</b></p>
+<img src="https://cdn.simpleicons.org/kaggle" height="20" alt="" />&nbsp; **Kaggle**
 
 - Intro to Machine Learning
 
-<p><img src="https://www.google.com/s2/favicons?domain=alison.com&sz=64" height="20" alt="Alison" />&nbsp; <b>Alison</b></p>
+<img src="https://www.google.com/s2/favicons?domain=alison.com&sz=64" height="20" alt="" />&nbsp; **Alison**
 
 - Master Generative AI
 
-**Other:** LinkedIn Mastery Workshop
+**Other**
+
+- LinkedIn Mastery Workshop
 
 </details>
 
