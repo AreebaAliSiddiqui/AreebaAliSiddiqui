@@ -83,6 +83,11 @@ Practising on [LeetCode](https://leetcode.com/u/AreebaAli/) and working through 
 ## Recent Activity
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#21](https://github.com/AreebaAliSiddiqui/ResumeAI/pull/21) in [AreebaAliSiddiqui/ResumeAI](https://github.com/AreebaAliSiddiqui/ResumeAI)
+2. 🔒 Closed issue [#1](https://github.com/AreebaAliSiddiqui/ResumeAI/issues/1) in [AreebaAliSiddiqui/ResumeAI](https://github.com/AreebaAliSiddiqui/ResumeAI)
+3. 🗣 Commented on [#21](https://github.com/AreebaAliSiddiqui/ResumeAI/pull/21#issuecomment-7949381035) in [AreebaAliSiddiqui/ResumeAI](https://github.com/AreebaAliSiddiqui/ResumeAI)
+4. 🎉 Merged PR [#4](https://github.com/AreebaAliSiddiqui/testing-sandbox/pull/4) in [AreebaAliSiddiqui/testing-sandbox](https://github.com/AreebaAliSiddiqui/testing-sandbox)
+5. 💪 Opened PR [#4](https://github.com/AreebaAliSiddiqui/testing-sandbox/pull/4) in [AreebaAliSiddiqui/testing-sandbox](https://github.com/AreebaAliSiddiqui/testing-sandbox)
 <!--END_SECTION:activity-->
 
 ## Achievements
