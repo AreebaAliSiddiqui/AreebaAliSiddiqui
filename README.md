@@ -12,9 +12,11 @@
 
 ## About Me
 
-I'm a Computer Science student at NED University, focused on machine learning, LLMs and AI agents. I like turning ideas into working software, and I'll read anything and everything. I'm looking for AI/ML internship opportunities.
-
-$$\textbf{Documents} \longrightarrow \textbf{Embeddings} \longrightarrow \textbf{Retrieval} \longrightarrow \textbf{Grounded Answers}$$
+- I'm a Computer Science junior at NED University of Engineering & Technology with a **CGPA of 3.75/4.00**.
+- I build LLM-powered applications, RAG-based document processing systems and data-driven web applications.
+- My current focus areas are **AI/ML, Generative AI & LLM Engineering, and Backend/Full-Stack Development**.
+- I enjoy working with Python, LLMs, RAG architectures, vector databases, APIs, and scalable software systems.
+- Beyond building, I'm constantly exploring new ideas, experimenting with technology and contributing to projects that create meaningful real-world impact
 
 ## Featured Projects
 
@@ -36,7 +38,20 @@ A Flask app that uses Gemini to optimize resumes for applicant tracking systems 
 
 ## Data Structures & Algorithms
 
-Practising on [LeetCode](https://leetcode.com/u/AreebaAli/) and working through [MIT 6.006 Introduction to Algorithms](https://github.com/AreebaAliSiddiqui/MIT-6.006-algorithms).
+<table align="center">
+  <tr>
+    <th>Platform</th>
+    <th>Problems Solved</th>
+    <th>Profile</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/leetcode" height="20" alt="" />&nbsp; LeetCode</td>
+    <td align="center"><b>39</b></td>
+    <td align="center"><a href="https://leetcode.com/u/AreebaAli/">AreebaAli</a></td>
+  </tr>
+</table>
+
+Also working through [MIT 6.006 Introduction to Algorithms](https://github.com/AreebaAliSiddiqui/MIT-6.006-algorithms).
 
 ## Tech Stack
 
