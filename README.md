@@ -22,13 +22,6 @@ $$\textbf{Documents} \longrightarrow \textbf{Embeddings} \longrightarrow \textbf
 
 A collaborative RAG app for chatting with PDFs, with source and page references, five answer modes and cloud sync for Google Drive, Dropbox and Notion.
 
-```mermaid
-flowchart LR
-    A[PDF] --> B[Text extraction] --> C[Chunking] --> D[Gemini embeddings] --> E[(ChromaDB)]
-    Q[Question] --> R[Retrieval]
-    E --> R --> G[Gemini LLM] --> H[Answer with page references]
-```
-
 ### [ResumeAI](https://github.com/AreebaAliSiddiqui/ResumeAI)
 
 A Flask app that uses Gemini to optimize resumes for applicant tracking systems (ATS).
@@ -47,12 +40,16 @@ Practising on [LeetCode](https://leetcode.com/u/AreebaAli/) and working through 
 
 ## Tech Stack
 
-| Area | Tools |
-|---|---|
-| Languages | Python · Java · SQL · HTML · CSS |
-| AI / ML | Machine Learning · NLP · LLMs · RAG · LangChain · Hugging Face · Ollama · Gemini API |
-| Backend & Data | Flask · ChromaDB · SQL Server |
-| Tools | Git · GitHub · GitHub Actions |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,html,css,bootstrap,flask,sklearn,git,github,githubactions" alt="Python, Java, HTML, CSS, Bootstrap, Flask, scikit-learn, Git, GitHub, GitHub Actions" />
+</p>
+<p align="center">
+  <img height="40" src="https://cdn.simpleicons.org/langchain/1C3C3C/ffffff" alt="LangChain" title="LangChain" />&nbsp;&nbsp;
+  <img height="40" src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" title="Hugging Face" />&nbsp;&nbsp;
+  <img height="40" src="https://cdn.simpleicons.org/ollama/000000/ffffff" alt="Ollama" title="Ollama" />&nbsp;&nbsp;
+  <img height="40" src="https://cdn.simpleicons.org/googlegemini" alt="Gemini" title="Gemini" />
+</p>
+<p align="center">Machine Learning · NLP · LLMs · RAG · ChromaDB · SQL · SQL Server</p>
 
 ## GitHub Stats
 
@@ -80,16 +77,6 @@ Practising on [LeetCode](https://leetcode.com/u/AreebaAli/) and working through 
 
 </div>
 
-## Recent Activity
-
-<!--START_SECTION:activity-->
-1. 🎉 Merged PR [#21](https://github.com/AreebaAliSiddiqui/ResumeAI/pull/21) in [AreebaAliSiddiqui/ResumeAI](https://github.com/AreebaAliSiddiqui/ResumeAI)
-2. 🔒 Closed issue [#1](https://github.com/AreebaAliSiddiqui/ResumeAI/issues/1) in [AreebaAliSiddiqui/ResumeAI](https://github.com/AreebaAliSiddiqui/ResumeAI)
-3. 🗣 Commented on [#21](https://github.com/AreebaAliSiddiqui/ResumeAI/pull/21#issuecomment-7949381035) in [AreebaAliSiddiqui/ResumeAI](https://github.com/AreebaAliSiddiqui/ResumeAI)
-4. 🎉 Merged PR [#4](https://github.com/AreebaAliSiddiqui/testing-sandbox/pull/4) in [AreebaAliSiddiqui/testing-sandbox](https://github.com/AreebaAliSiddiqui/testing-sandbox)
-5. 💪 Opened PR [#4](https://github.com/AreebaAliSiddiqui/testing-sandbox/pull/4) in [AreebaAliSiddiqui/testing-sandbox](https://github.com/AreebaAliSiddiqui/testing-sandbox)
-<!--END_SECTION:activity-->
-
 ## Achievements
 
 - 🏆 **Winner, Coding Competition, TechFiesta 2K26** (Department of CS, TIEST, NED University) · [post](https://www.linkedin.com/posts/areebaalisiddiqui_codingcompetition-techfiesta2k26-neduniversity-activity-7531757226189885441-ATXu/)
@@ -97,18 +84,55 @@ Practising on [LeetCode](https://leetcode.com/u/AreebaAli/) and working through 
 
 ## Certifications
 
-- **Associate AI Engineer for Developers** · DataCamp
-- **Developing LLM Applications with LangChain** · DataCamp
-- **Vector Databases for Embeddings with Pinecone** · DataCamp
-- **Responsible AI: Applying AI Principles with Google Cloud** · Google Cloud Skills Boost
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><img src="https://cdn.simpleicons.org/datacamp" height="48" alt="DataCamp" /><br /><br /><b>Associate AI Engineer for Developers</b><br /><sub>DataCamp</sub></td>
+    <td align="center" width="25%"><img src="https://cdn.simpleicons.org/datacamp" height="48" alt="DataCamp" /><br /><br /><b>LLM Applications with LangChain</b><br /><sub>DataCamp</sub></td>
+    <td align="center" width="25%"><img src="https://cdn.simpleicons.org/datacamp" height="48" alt="DataCamp" /><br /><br /><b>Vector Databases with Pinecone</b><br /><sub>DataCamp</sub></td>
+    <td align="center" width="25%"><img src="https://cdn.simpleicons.org/googlecloud" height="48" alt="Google Cloud" /><br /><br /><b>Responsible AI: Applying AI Principles</b><br /><sub>Google Cloud</sub></td>
+  </tr>
+</table>
 
 <details>
 <summary><b>View all certifications</b></summary>
+<br />
 
-**DataCamp:** Intermediate SQL · Introduction to SQL · Prompt Engineering with the OpenAI API · Software Engineering Principles in Python · Introduction to Embeddings with the OpenAI API · Developing AI Systems with the OpenAI API · LLMOps Concepts · Working with Hugging Face · ChatGPT Prompt Engineering for Developers · Working with the OpenAI API · AI Fundamentals · Understanding Machine Learning
+<p><img src="https://cdn.simpleicons.org/datacamp" height="20" alt="DataCamp" />&nbsp; <b>DataCamp</b></p>
 
-**Google Cloud Skills Boost:** Prompt Design in Vertex AI · Introduction to Responsible AI · Introduction to Generative AI · Introduction to Large Language Models
+- Intermediate SQL
+- Introduction to SQL
+- Prompt Engineering with the OpenAI API
+- Software Engineering Principles in Python
+- Introduction to Embeddings with the OpenAI API
+- Developing AI Systems with the OpenAI API
+- LLMOps Concepts
+- Working with Hugging Face
+- ChatGPT Prompt Engineering for Developers
+- Working with the OpenAI API
+- AI Fundamentals
+- Understanding Machine Learning
 
-**Others:** Intro to Machine Learning (Kaggle) · Master Generative AI (Alison) · LinkedIn Mastery Workshop
+<p><img src="https://cdn.simpleicons.org/googlecloud" height="20" alt="Google Cloud Skills Boost" />&nbsp; <b>Google Cloud Skills Boost</b></p>
+
+- Prompt Design in Vertex AI
+- Introduction to Responsible AI
+- Introduction to Generative AI
+- Introduction to Large Language Models
+
+<p><img src="https://cdn.simpleicons.org/kaggle" height="20" alt="Kaggle" />&nbsp; <b>Kaggle</b></p>
+
+- Intro to Machine Learning
+
+<p><img src="https://www.google.com/s2/favicons?domain=alison.com&sz=64" height="20" alt="Alison" />&nbsp; <b>Alison</b></p>
+
+- Master Generative AI
+
+**Other:** LinkedIn Mastery Workshop
 
 </details>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AreebaAliSiddiqui&label=Profile+views&color=58A6FF&style=flat" alt="Profile views" />
+</p>
